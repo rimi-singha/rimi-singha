@@ -9,7 +9,6 @@
 <p align="center">
   Engineering student passionate about software development, problem-solving, and building meaningful digital experiences.
 </p>
-
 ---
 
 <h2 align="left">👩‍💻 About Me</h2>
@@ -22,7 +21,7 @@
 
 ---
 
-<h2 align="left">Languages</h2>
+<h2 align="left">Core Languages</h2>
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" />
