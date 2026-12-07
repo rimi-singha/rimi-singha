@@ -9,7 +9,6 @@
 <p align="center">
   Engineering student passionate about software development, problem-solving, and building meaningful digital experiences.
 </p>
----
 
 <h2 align="left">👩‍💻 About Me</h2>
 
