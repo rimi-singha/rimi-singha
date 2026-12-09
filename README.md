@@ -22,14 +22,6 @@
   🚀 Interested in emerging technologies and developing impactful solutions.
 </p>
 
----
-
-<h2 align="center">💻 Languages</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java" height="50" alt="C, Java">
-</p>
-
 <h2 align="center">🎨 Frontend Development</h2>
 
 <p align="center">
@@ -42,19 +34,18 @@
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" height="50" alt="Node.js, Express, MongoDB, MySQL">
 </p>
 
+<h2 align="center">🛠️ Tools & Platforms</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,npm" height="50" alt="VS Code, Git, GitHub, Postman, npm">
+</p>
 <h2 align="center">💻 Languages</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,java" height="50" alt="C, Java">
 </p>
 
-<h2 align="center">🛠️ Tools & Platforms</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,npm" height="50" alt="VS Code, Git, GitHub, Postman, npm">
-</p>
-
----
 
 <h2 align="center">🌐 Connect With Me</h2>
 
