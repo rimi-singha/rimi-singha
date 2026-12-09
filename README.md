@@ -83,8 +83,6 @@ I build full-stack web applications, care about clean code and good user experie
  
 ## 🤝 Let's Connect
  
-I'm always happy to talk about web development or collaborate on projects.
- 
 <div align="center">
  
 <a href="https://www.linkedin.com/in/rimi-singha-287484386"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
