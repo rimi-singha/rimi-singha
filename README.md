@@ -5,11 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:1D4E89,100:2D69B2&height=220&section=header&text=Rimi%20Singha&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%7C%20Problem%20Solver&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4DA3FF&center=true&vCenter=true&width=600&lines=Building+full-stack+web+apps+with+the+MERN+stack;Solving+problems+with+Data+Structures+%26+Algorithms;Turning+ideas+into+clean%2C+scalable+code" alt="Typing SVG" />
- 
-<br/>
- 
-<img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level%20Roles-2EA043?style=for-the-badge" />
- 
+
 <br/><br/>
  
 <a href="https://www.linkedin.com/in/rimi-singha-287484386"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -55,6 +51,7 @@ I build full-stack web applications, care about clean code and good user experie
  
 </div>
  
+---
  
 ## 📊 GitHub Stats
  
@@ -80,13 +77,13 @@ I build full-stack web applications, care about clean code and good user experie
 - ✅ Build and deploy more full-stack projects with authentication, REST APIs and clean UI
 - ✅ Solve DSA problems consistently and strengthen core CS fundamentals
 - ✅ Contribute to open source and collaborate with other developers
-- ✅ Land an internship / entry-level role as a Software or Full-Stack Developer
+- ✅ Grow as a Full-Stack Developer by learning system design and backend architecture
  
 ---
  
 ## 🤝 Let's Connect
  
-I'm always happy to talk about web development, collaborate on projects, or hear about opportunities.
+I'm always happy to talk about web development or collaborate on projects.
  
 <div align="center">
  
