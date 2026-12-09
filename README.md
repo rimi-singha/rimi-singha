@@ -12,9 +12,9 @@
 
 ---
 
-<h2 align="center">👩‍💻 About Me</h2>
+<h2 >👩‍💻 About Me</h2>
 
-<p align="center">
+<p>
   🎓 Engineering student at Narula Institute of Technology.<br>
   💻 Focused on Full-Stack Development and Software Engineering.<br>
   🧩 Building projects using JavaScript, React, Node.js and MongoDB.<br>
@@ -40,6 +40,12 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" height="50" alt="Node.js, Express, MongoDB, MySQL">
+</p>
+
+<h2 align="center">💻 Languages</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java" height="50" alt="C, Java">
 </p>
 
 <h2 align="center">🛠️ Tools & Platforms</h2>
